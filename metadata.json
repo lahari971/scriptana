@@ -1,0 +1,6 @@
+{
+  "name": "Continuum",
+  "description": "AI-powered script continuity and narrative consistency analysis workspace using Retrieval-Augmented Generation (RAG).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
